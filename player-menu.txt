@@ -1,1 +1,1 @@
-player menu started
+player menu started with started game settings and exit buttons
